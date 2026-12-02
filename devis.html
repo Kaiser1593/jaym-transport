@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Demande de devis — JAYM Transport</title>
+<meta name="description" content="Demandez un devis pour un transport de voyageurs : autocar, van, berline ou standard. Réponse personnalisée, trajets Paris – CDG dès 70 €.">
+<meta name="theme-color" content="#0A0A0A">
+<link rel="icon" href="images/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="page-devis">
+<a class="skip" href="#main">Aller au contenu</a>
+
+<header class="nav solid" id="nav">
+  <div class="nav__in">
+    <a class="logo" href="index.html" aria-label="JAYM Transport, accueil"><img src="images/logo.png" width="1077" height="406" alt="JAYM Transport"></a>
+    <nav class="nav__links" aria-label="Navigation principale">
+      <a href="index.html#flotte">Véhicules</a>
+      <a href="index.html#interieur">À bord</a>
+      <a href="index.html#tarifs">Tarifs CDG</a>
+      <a href="devis.html" aria-current="page">Devis</a>
+    </nav>
+    <div class="nav__right">
+      <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu"><span class="menu-btn__t">Menu</span><span class="menu-btn__i" aria-hidden="true"></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="menu" id="menu">
+  <nav aria-label="Navigation mobile">
+    <a href="index.html#flotte"><span>01</span>Véhicules</a>
+    <a href="index.html#interieur"><span>02</span>À bord</a>
+    <a href="index.html#tarifs"><span>03</span>Tarifs CDG</a>
+    <a href="devis.html"><span>04</span>Devis</a>
+  </nav>
+  <p class="menu__foot">reservation@jaym.example · Île-de-France</p>
+</div>
+
+<main id="main">
+
+<section class="page-head">
+  <div class="wrap">
+    <p class="eyebrow">JAYM Transport · Tarification</p>
+    <h1>Demande de devis</h1>
+    <p class="lead">Décrivez votre trajet : nous vous répondons avec une proposition de prix adaptée à votre groupe, sans engagement.</p>
+  </div>
+</section>
+
+<section class="sec devis">
+  <div class="wrap devis__grid">
+
+    <div class="devis__main">
+      <p class="eyebrow">Formulaire de demande</p>
+      <h2>Votre trajet en quelques lignes</h2>
+      <p class="muted">Les champs marqués d’une étoile (<span aria-hidden="true">*</span><span class="sr">astérisque</span>) sont obligatoires.</p>
+
+      <form id="devisForm" class="dform" novalidate>
+
+        <fieldset class="seg" aria-label="Type de trajet">
+          <label><input type="radio" name="trajet" value="Aller simple" checked><span>Aller simple</span></label>
+          <label><input type="radio" name="trajet" value="Aller-retour"><span>Aller-retour</span></label>
+        </fieldset>
+
+        <fieldset class="seg seg--sm" aria-label="Vous êtes">
+          <label><input type="radio" name="profil" value="Particulier" checked><span>Particulier</span></label>
+          <label><input type="radio" name="profil" value="Société"><span>Société</span></label>
+        </fieldset>
+
+        <label id="societeRow" hidden>Nom de la société *
+          <input type="text" name="societe" autocomplete="organization" placeholder="Ex. : Durand Voyages…">
+        </label>
+
+        <div class="row">
+          <label>Nom *<input type="text" name="nom" autocomplete="family-name" placeholder="Ex. : Dupont…" required></label>
+          <label>Prénom *<input type="text" name="prenom" autocomplete="given-name" placeholder="Ex. : Jean…" required></label>
+        </div>
+
+        <div class="row">
+          <label>Ville de départ *<input type="text" id="from" name="depart" autocomplete="off" placeholder="Ex. : Paris 15e…" required></label>
+          <label>Ville d’arrivée *<input type="text" id="to" name="arrivee" autocomplete="off" placeholder="Ex. : Aéroport Roissy-CDG…" required></label>
+        </div>
+
+        <div class="row">
+          <label>Date de départ *<input type="date" id="dateGo" name="date" required></label>
+          <label>Heure de départ *<input type="time" name="heure" required></label>
+        </div>
+
+        <div class="row" id="retourRow" hidden>
+          <label>Date de retour *<input type="date" id="dateBack" name="date_retour"></label>
+          <label>Heure de retour *<input type="time" name="heure_retour"></label>
+        </div>
+
+        <div class="row">
+          <label>Passagers *<input type="number" inputmode="numeric" id="pax" name="passagers" min="1" max="49" value="2" autocomplete="off" required></label>
+          <label>Bagages<input type="number" inputmode="numeric" id="bags" name="bagages" min="0" max="60" value="1" autocomplete="off"></label>
+        </div>
+
+        <div class="reco" id="reco" aria-live="polite">
+          <span class="reco__k">Véhicule conseillé</span>
+          <strong id="recoName">Standard</strong>
+          <span id="recoPrice">70&nbsp;€ · Paris → CDG</span>
+        </div>
+
+        <label>Véhicule souhaité
+          <select name="vehicule" id="veh">
+            <option value="">Je ne sais pas, conseillez-moi</option>
+            <option>Standard</option>
+            <option>Berline</option>
+            <option>Van</option>
+            <option>Autocar</option>
+          </select>
+        </label>
+
+        <div class="row">
+          <label>E-mail *<input type="email" name="email" autocomplete="email" spellcheck="false" placeholder="Ex. : vous@exemple.fr…" required></label>
+          <label>Téléphone<input type="tel" name="tel" autocomplete="tel" inputmode="tel" placeholder="Ex. : 06 00 00 00 00…"></label>
+        </div>
+
+        <label>Demandes particulières
+          <textarea name="message" rows="4" placeholder="Siège enfant, arrêt intermédiaire, bagages volumineux…"></textarea>
+        </label>
+
+        <p class="muted rgpd">Vos données servent uniquement à répondre à votre demande de devis. <a href="confidentialite.html">En savoir plus sur vos droits</a>.</p>
+        <button class="btn" type="submit">Obtenir un devis</button>
+        <p class="note" id="note" role="status"></p>
+      </form>
+    </div>
+
+    <aside class="devis__side" aria-label="Informations complémentaires">
+      <div class="panel">
+        <h3>Vous avez déjà un programme écrit ?</h3>
+        <p class="muted">Si vous disposez d’un programme détaillé (PDF, Word…), envoyez-le directement à <a href="mailto:reservation@jaym.example">reservation@jaym.example</a> : nous préparons le devis sur cette base.</p>
+      </div>
+
+      <div class="panel">
+        <h3>Nos engagements</h3>
+        <ul class="checks">
+          <li><strong>Réponse rapide</strong><span>Votre devis personnalisé vous est envoyé par e-mail.</span></li>
+          <li><strong>Prix annoncé à l’avance</strong><span>Le montant du devis est celui que vous payez.</span></li>
+          <li><strong>Sans engagement</strong><span>Recevoir un devis ne crée aucune obligation.</span></li>
+          <li><strong>Conseil sur le véhicule</strong><span>Standard, berline, van ou autocar : nous choisissons le plus adapté.</span></li>
+        </ul>
+      </div>
+
+      <div class="panel">
+        <h3>Besoin urgent ?</h3>
+        <p class="muted">Écrivez-nous à <a href="mailto:reservation@jaym.example">reservation@jaym.example</a> en précisant « urgent » dans l’objet.</p>
+        <p class="zone"><strong>Zone d’intervention</strong><br>Île-de-France, aéroport Roissy-CDG. Autres destinations sur demande.</p>
+      </div>
+    </aside>
+
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__top">
+    <div class="foot__brand">
+      <a class="logo logo--foot" href="index.html" aria-label="JAYM Transport, accueil"><img src="images/logo.png" width="1077" height="406" alt="JAYM Transport" loading="lazy"></a>
+      <p>Transport de voyageurs en Île-de-France : autocar, van, berline et standard. Transferts Paris – Roissy-CDG à prix annoncé avant le départ.</p>
+      <a class="btn btn--sm" href="devis.html">Demander un devis</a>
+    </div>
+    <nav class="foot__col" aria-label="Pied de page : navigation">
+      <h2>Navigation</h2>
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="index.html#flotte">Véhicules</a></li>
+        <li><a href="index.html#interieur">À bord</a></li>
+        <li><a href="index.html#tarifs">Tarifs Paris – CDG</a></li>
+        <li><a href="devis.html">Devis</a></li>
+      </ul>
+    </nav>
+    <div class="foot__col">
+      <h2>Nos véhicules</h2>
+      <ul>
+        <li>Autocar, 49&nbsp;places</li>
+        <li>Van, 6&nbsp;passagers</li>
+        <li>Berline, 3&nbsp;passagers</li>
+        <li>Standard, 3&nbsp;passagers</li>
+      </ul>
+    </div>
+    <div class="foot__col">
+      <h2>Contact</h2>
+      <ul>
+        <li><a href="mailto:reservation@jaym.example">reservation@jaym.example</a></li>
+        <li>2 sente de la Ferme, 93230 Romainville</li>
+        <li>Île-de-France, aéroport Roissy-CDG</li>
+        <li><a href="devis.html">Formulaire de devis</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot__bar">
+    <div class="wrap foot__bar-in">
+      <p>© 2026 JAYM Transport · SAS au capital de 13&nbsp;550&nbsp;€ · RCS Bobigny 910&nbsp;765&nbsp;726</p>
+      <nav aria-label="Informations légales">
+        <ul>
+          <li><a href="mentions-legales.html">Mentions légales</a></li>
+          <li><a href="confidentialite.html">Confidentialité</a></li>
+          <li><a href="cgv.html">CGV</a></li>
+          <li><a href="cookies.html">Cookies</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</footer>
+
+<script src="devis.js"></script>
+</body>
+</html>

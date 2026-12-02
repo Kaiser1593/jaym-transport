@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JAYM Transport — Autocar, van et berline pour voyageurs</title>
+<meta name="description" content="Transport de voyageurs en Île-de-France : autocar 49 places, van 6 places, berline et standard. Paris – Aéroport CDG dès 70 €.">
+<meta name="theme-color" content="#0A0A0A">
+<meta property="og:title" content="JAYM Transport — Transport de voyageurs">
+<meta property="og:description" content="Autocar, van, berline : transferts Paris – CDG dès 70 € et autocar sur devis.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="images/hero.jpg">
+<link rel="icon" href="images/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="images/hero.jpg">
+<script>
+  // Animations activées seulement si le visiteur ne les a pas désactivées
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('js');
+</script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+
+<div class="loader" id="loader" aria-hidden="true">
+  <img src="images/logo.png" width="1077" height="406" alt="">
+  <div class="loader__count"><span id="loaderNum">0</span>%</div>
+  <div class="loader__bar"><i id="loaderBar"></i></div>
+</div>
+
+<header class="nav" id="nav">
+  <div class="nav__in">
+    <a class="logo" href="#top" aria-label="JAYM Transport, accueil"><img src="images/logo.png" width="1077" height="406" alt="JAYM Transport"></a>
+    <nav class="nav__links" aria-label="Navigation principale">
+      <a href="#flotte">Véhicules</a>
+      <a href="#interieur">À bord</a>
+      <a href="#tarifs">Tarifs CDG</a>
+      <a href="devis.html">Devis</a>
+    </nav>
+    <div class="nav__right">
+      <a class="btn btn--sm nav__cta" href="devis.html">Demander un devis</a>
+      <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu"><span class="menu-btn__t">Menu</span><span class="menu-btn__i" aria-hidden="true"></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="menu" id="menu">
+  <nav aria-label="Navigation mobile">
+    <a href="#flotte"><span>01</span>Véhicules</a>
+    <a href="#interieur"><span>02</span>À bord</a>
+    <a href="#tarifs"><span>03</span>Tarifs CDG</a>
+    <a href="devis.html"><span>04</span>Devis</a>
+  </nav>
+  <p class="menu__foot">reservation@jaym.example · Île-de-France</p>
+</div>
+
+<main id="main">
+
+<section class="hero" id="top">
+  <img class="hero__bg" src="images/hero.jpg" width="1600" height="895" alt="Votre chauffeur en costume entre un van et une berline Mercedes noirs" fetchpriority="high">
+  <div class="hero__shade"></div>
+  <div class="wrap hero__in">
+    <div class="hero__text">
+      <h1 id="h1">Transport de voyageurs, de Paris à Roissy-CDG.</h1>
+      <p class="lead">Autocar, van, berline : un prix annoncé avant le départ.</p>
+      <div class="actions">
+        <a class="btn" href="devis.html">Demander un devis</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--alt fleet" id="flotte">
+  <div class="fleet__pin" id="fleetPin">
+    <div class="wrap">
+      <h2 class="reveal">Quatre véhicules, du trajet à deux au groupe de 49</h2>
+    </div>
+    <div class="grid" id="track">
+      <article class="card">
+        <div class="card__vis"><img src="images/autocar.jpg" width="1000" height="750" loading="lazy" alt="Autocar Scania blanc garé à Paris"></div>
+        <h3>Autocar</h3>
+        <ul class="facts"><li><strong>49</strong> places max</li><li>Soutes à bagages</li></ul>
+        <p class="price">Tarif sur devis</p>
+        <a class="link" href="devis.html">Demander un devis</a>
+      </article>
+      <article class="card">
+        <div class="card__vis"><img src="images/van.jpg" width="1000" height="750" loading="lazy" alt="Van Mercedes noir, vue avant"></div>
+        <h3>Van</h3>
+        <ul class="facts"><li><strong>6</strong> passagers max</li><li><strong>8</strong> bagages max</li></ul>
+        <p class="price">100&nbsp;€ <small>Paris → CDG</small></p>
+        <a class="link" href="devis.html">Demander un devis</a>
+      </article>
+      <article class="card">
+        <div class="card__vis"><img src="images/berline.jpg" width="899" height="674" loading="lazy" alt="Berline Mercedes noire garée le long d’une haie"></div>
+        <h3>Berline</h3>
+        <ul class="facts"><li><strong>3</strong> passagers max</li><li><strong>3</strong> bagages max</li></ul>
+        <p class="price">90&nbsp;€ <small>Paris → CDG</small></p>
+        <a class="link" href="devis.html">Demander un devis</a>
+      </article>
+      <article class="card">
+        <div class="card__vis"><img src="images/standard.jpg" width="840" height="630" loading="lazy" alt="Berline Mercedes noire, vue de face"></div>
+        <h3>Standard</h3>
+        <ul class="facts"><li><strong>3</strong> passagers max</li><li><strong>2</strong> bagages max</li></ul>
+        <p class="price">70&nbsp;€ <small>Paris → CDG</small></p>
+        <a class="link" href="devis.html">Demander un devis</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="interieur">
+  <div class="wrap">
+    <h2 class="reveal">À bord : cuir, silence et espace aux jambes</h2>
+    <div class="gallery">
+      <img src="images/mercedes-face.jpg" width="1400" height="1050" loading="lazy" alt="Mercedes noire vue de face sur un parking, calandre chromée">
+      <img src="images/berline-volant.jpg" width="1000" height="750" loading="lazy" alt="Poste de conduite de la berline avec écrans numériques">
+      <img src="images/berline-interieur.jpg" width="1400" height="1050" loading="lazy" alt="Sièges avant en cuir noir matelassé d’une Mercedes">
+      <img src="images/autocar-garage.jpg" width="1000" height="750" loading="lazy" alt="Avant de l’autocar blanc, pare-brise panoramique">
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--alt" id="tarifs">
+  <div class="wrap split">
+    <div>
+      <h2 class="reveal">Paris – CDG : le prix est fixe</h2>
+      <p class="lead">Tarif par véhicule, pas par personne. Bagages et attente à l’aéroport inclus dans le prix annoncé.</p>
+    </div>
+    <table class="tarif">
+      <caption class="sr">Tarifs Paris vers aéroport CDG</caption>
+      <thead><tr><th scope="col">Véhicule</th><th scope="col">Capacité</th><th scope="col">Prix</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Standard</th><td>3 pers. · 2 bagages</td><td>70&nbsp;€</td></tr>
+        <tr><th scope="row">Berline</th><td>3 pers. · 3 bagages</td><td>90&nbsp;€</td></tr>
+        <tr><th scope="row">Van</th><td>6 pers. · 8 bagages</td><td>100&nbsp;€</td></tr>
+        <tr><th scope="row">Autocar</th><td>49 places</td><td>Sur devis</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="cta" aria-labelledby="ctaTitle">
+  <div class="wrap cta__in">
+    <h2 id="ctaTitle">Organisez votre prochain déplacement</h2>
+    <p class="cta__sub">Autocar, van ou berline : dites-nous où vous allez, nous vous répondons avec un prix.</p>
+    <a class="btn btn--dark" href="devis.html">Demander un devis</a>
+    <ul class="cta__checks">
+      <li>Sans engagement</li>
+      <li>Prix annoncé avant le départ</li>
+      <li>Réponse par e-mail</li>
+    </ul>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__top">
+    <div class="foot__brand">
+      <a class="logo logo--foot" href="index.html" aria-label="JAYM Transport, accueil"><img src="images/logo.png" width="1077" height="406" alt="JAYM Transport" loading="lazy"></a>
+      <p>Transport de voyageurs en Île-de-France : autocar, van, berline et standard. Transferts Paris – Roissy-CDG à prix annoncé avant le départ.</p>
+      <a class="btn btn--sm" href="devis.html">Demander un devis</a>
+    </div>
+    <nav class="foot__col" aria-label="Pied de page : navigation">
+      <h2>Navigation</h2>
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="index.html#flotte">Véhicules</a></li>
+        <li><a href="index.html#interieur">À bord</a></li>
+        <li><a href="index.html#tarifs">Tarifs Paris – CDG</a></li>
+        <li><a href="devis.html">Devis</a></li>
+      </ul>
+    </nav>
+    <div class="foot__col">
+      <h2>Nos véhicules</h2>
+      <ul>
+        <li>Autocar, 49&nbsp;places</li>
+        <li>Van, 6&nbsp;passagers</li>
+        <li>Berline, 3&nbsp;passagers</li>
+        <li>Standard, 3&nbsp;passagers</li>
+      </ul>
+    </div>
+    <div class="foot__col">
+      <h2>Contact</h2>
+      <ul>
+        <li><a href="mailto:reservation@jaym.example">reservation@jaym.example</a></li>
+        <li>2 sente de la Ferme, 93230 Romainville</li>
+        <li>Île-de-France, aéroport Roissy-CDG</li>
+        <li><a href="devis.html">Formulaire de devis</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot__bar">
+    <div class="wrap foot__bar-in">
+      <p>© 2026 JAYM Transport · SAS au capital de 13&nbsp;550&nbsp;€ · RCS Bobigny 910&nbsp;765&nbsp;726</p>
+      <nav aria-label="Informations légales">
+        <ul>
+          <li><a href="mentions-legales.html">Mentions légales</a></li>
+          <li><a href="confidentialite.html">Confidentialité</a></li>
+          <li><a href="cgv.html">CGV</a></li>
+          <li><a href="cookies.html">Cookies</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
