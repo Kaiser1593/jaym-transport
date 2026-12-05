@@ -79,7 +79,7 @@ Direction « service » : fonds plats, sobriété, palette reprise du logo (noir
 
 - **Photo du Standard** : la carte réutilise un recadrage de la photo de groupe (berline à droite). Remplacer `images/standard.jpg` par une photo dédiée.
 - **Plaques d'immatriculation** visibles sur plusieurs photos (van, berline, autocar) : à flouter si vous ne souhaitez pas les montrer.
-- **Nom commercial, logo, e-mail, téléphone, zone d'activité** : `JAYM Transport` et `reservation@jaym.example` sont des valeurs provisoires.
+- **Nom commercial, logo, zone d'activité** : `JAYM Transport` est une valeur provisoire ; e-mail (`adtransport93@gmail.com`) et téléphone sont renseignés.
 - **Envoi du formulaire** : il ouvre actuellement le client mail (`mailto:`). Pour un envoi direct, brancher un service (Formspree, Netlify Forms, API maison).
 - **Conditions du tarif** (bagages et attente inclus, horaires de nuit, péages) : à confirmer, le texte actuel est une hypothèse.
 - **Mentions légales et CGV**.
