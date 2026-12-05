@@ -72,7 +72,7 @@ f.addEventListener('submit', e => {
     `E-mail : ${d.get('email')}${d.get('tel') ? ' · Tél. : ' + d.get('tel') : ''}`,
     d.get('message') ? `Demandes particulières : ${d.get('message')}` : null
   ].filter(Boolean).join('\n');
-  location.href = 'mailto:reservation@jaym.example?subject=' + encodeURIComponent('Demande de devis') + '&body=' + encodeURIComponent(lines);
+  location.href = 'mailto:adtransport93@gmail.com?subject=' + encodeURIComponent('Demande de devis') + '&body=' + encodeURIComponent(lines);
   $('note').textContent = 'Votre messagerie s’ouvre avec la demande prête à envoyer.';
 });
 
