@@ -90,6 +90,7 @@ a{color:inherit}
 .sec{padding:96px 0}
 .sec--alt{background:var(--bg2)}
 .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;max-width:var(--wrap);margin:44px auto 0;padding-inline:var(--pad)}
+.grid--3{grid-template-columns:repeat(3,1fr)}
 .card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:14px 14px 22px;display:flex;flex-direction:column;gap:10px;transition:transform .2s}
 .card:hover{transform:translateY(-2px);box-shadow:0 10px 28px rgba(0,0,0,.45)}
 .card h3,.card .facts,.card .price,.card .link{padding-inline:8px}
@@ -104,16 +105,15 @@ a{color:inherit}
 .link::after{content:"";position:absolute;left:8px;right:8px;bottom:2px;height:2px;background:var(--green);transform:scaleX(.35);transform-origin:left;transition:transform .25s}
 .link:hover::after,.link:focus-visible::after{transform:scaleX(1)}
 
-/* flotte défilant à l'horizontale (activée par le script sur grand écran) */
-.fleet.is-h{padding:0}
-.fleet.is-h .fleet__pin{height:100vh;display:flex;flex-direction:column;justify-content:center;overflow:hidden}
-.fleet.is-h .grid{display:flex;flex-wrap:nowrap;gap:24px;max-width:none;margin:40px 0 0;width:max-content;padding-inline:calc(max(0px,(100vw - var(--wrap))/2) + var(--pad))}
-.fleet.is-h .card{width:min(38vw,430px);flex:none}
-
 .gallery{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:44px}
 .gallery img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--r)}
 
 .split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.autocar{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:center}
+.autocar__vis img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--r)}
+.autocar__txt .facts{margin-top:22px}
+.autocar__txt .price{margin-top:6px}
+.autocar__txt .btn{margin-top:22px}
 .tarif{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
 .tarif th,.tarif td{text-align:left;padding:18px 20px;border-bottom:1px solid var(--line)}
 .tarif thead th{font-size:.8rem;text-transform:uppercase;letter-spacing:.08em;color:var(--green)}
@@ -219,7 +219,7 @@ textarea::placeholder{color:#6F776F}
 @media (min-width:961px){.menu-btn,.menu{display:none}}
 @media (max-width:960px){
   .grid{grid-template-columns:repeat(2,1fr)}
-  .split{grid-template-columns:1fr;gap:36px}
+  .split,.autocar{grid-template-columns:1fr;gap:36px}
   .hero__in{flex-direction:column;align-items:flex-start}
 }
 @media (max-width:600px){
@@ -270,3 +270,7 @@ textarea::placeholder{color:#6F776F}
 .btn:focus-visible{outline:2px solid #fff;outline-offset:3px}
 .btn:focus-visible::before{transform:none}
 @media (prefers-reduced-motion:reduce){.btn::before{transition:none}}
+
+/* Antispam du formulaire : case invisible */
+.dform .botcheck{display:none}
+.note a{color:var(--green)}

@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>JAYM Transport — Autocar, van et berline pour voyageurs</title>
-<meta name="description" content="Transport de voyageurs en Île-de-France : autocar 49 places, van 6 places, berline et standard. Paris – Aéroport CDG dès 70 €.">
+<title>JAYM Transport — VTC et autocar pour voyageurs en Île-de-France</title>
+<meta name="description" content="VTC (standard, berline, van) et autocar 49 places : aéroports, gares, Disneyland Paris et tous vos trajets en Île-de-France. Demandez un devis.">
 <meta name="theme-color" content="#0A0A0A">
 <meta property="og:title" content="JAYM Transport — Transport de voyageurs">
-<meta property="og:description" content="Autocar, van, berline : transferts Paris – CDG dès 70 € et autocar sur devis.">
+<meta property="og:description" content="VTC et autocar : aéroports, gares, Disneyland Paris. Demandez un devis.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="images/hero.jpg">
 <link rel="icon" href="images/logo.png">
@@ -34,9 +34,9 @@
   <div class="nav__in">
     <a class="logo" href="#top" aria-label="JAYM Transport, accueil"><img src="images/logo.png" width="1077" height="406" alt="JAYM Transport"></a>
     <nav class="nav__links" aria-label="Navigation principale">
-      <a href="#flotte">Véhicules</a>
-      <a href="#interieur">À bord</a>
-      <a href="#tarifs">Tarifs CDG</a>
+      <a href="#vtc">VTC</a>
+      <a href="#autocar">Autocar</a>
+      <a href="#tarifs">Tarifs</a>
       <a href="devis.html">Devis</a>
     </nav>
     <div class="nav__right">
@@ -48,9 +48,9 @@
 
 <div class="menu" id="menu">
   <nav aria-label="Navigation mobile">
-    <a href="#flotte"><span>01</span>Véhicules</a>
-    <a href="#interieur"><span>02</span>À bord</a>
-    <a href="#tarifs"><span>03</span>Tarifs CDG</a>
+    <a href="#vtc"><span>01</span>VTC</a>
+    <a href="#autocar"><span>02</span>Autocar</a>
+    <a href="#tarifs"><span>03</span>Tarifs</a>
     <a href="devis.html"><span>04</span>Devis</a>
   </nav>
   <p class="menu__foot">adtransport93@gmail.com · Île-de-France</p>
@@ -63,8 +63,8 @@
   <div class="hero__shade"></div>
   <div class="wrap hero__in">
     <div class="hero__text">
-      <h1 id="h1">Transport de voyageurs, de Paris à Roissy-CDG</h1>
-      <p class="lead">Autocar, van, berline : un prix annoncé avant le départ</p>
+      <h1 id="h1">Transport de voyageurs en Île-de-France</h1>
+      <p class="lead">VTC et autocar : aéroports, gares, Disneyland Paris et tous vos trajets</p>
       <div class="actions">
         <a class="btn" href="devis.html">Demander un devis</a>
       </div>
@@ -72,40 +72,66 @@
   </div>
 </section>
 
-<section class="sec sec--alt fleet" id="flotte">
-  <div class="fleet__pin" id="fleetPin">
-    <div class="wrap">
-      <h2 class="reveal">Quatre véhicules, du trajet à deux au groupe de 49</h2>
+<section class="sec sec--alt" id="vtc">
+  <div class="wrap">
+    <p class="eyebrow">VTC · de 1 à 6 passagers</p>
+    <h2 class="reveal">VTC : trois véhicules selon vos passagers et vos bagages</h2>
+    <p class="lead">Aéroports, gares, Disneyland Paris et tous vos trajets en Île-de-France.</p>
+  </div>
+  <div class="grid grid--3">
+    <article class="card">
+      <div class="card__vis"><img src="images/standard.jpg" width="840" height="630" loading="lazy" alt="Berline Mercedes noire, vue de face"></div>
+      <h3>Standard</h3>
+      <ul class="facts"><li><strong>3</strong> passagers max</li><li><strong>2 à 4</strong> bagages</li></ul>
+      <p class="price">80&nbsp;€ <small>exemple Paris → CDG</small></p>
+      <a class="link" href="devis.html?vehicule=Standard">Demander un devis</a>
+    </article>
+    <article class="card">
+      <div class="card__vis"><img src="images/berline.jpg" width="899" height="674" loading="lazy" alt="Berline Mercedes noire garée le long d’une haie"></div>
+      <h3>Berline</h3>
+      <ul class="facts"><li><strong>3</strong> passagers max</li><li><strong>2 à 4</strong> bagages</li></ul>
+      <p class="price">100&nbsp;€ <small>exemple Paris → CDG</small></p>
+      <a class="link" href="devis.html?vehicule=Berline">Demander un devis</a>
+    </article>
+    <article class="card">
+      <div class="card__vis"><img src="images/van.jpg" width="1000" height="750" loading="lazy" alt="Van Mercedes noir, vue avant"></div>
+      <h3>Van</h3>
+      <ul class="facts"><li><strong>6</strong> passagers max</li><li>Jusqu’à <strong>10</strong> bagages</li></ul>
+      <p class="price">120&nbsp;€ <small>exemple Paris → CDG</small></p>
+      <a class="link" href="devis.html?vehicule=Van">Demander un devis</a>
+    </article>
+  </div>
+</section>
+
+<section class="sec" id="tarifs">
+  <div class="wrap split">
+    <div>
+      <p class="eyebrow">Exemples de tarifs VTC</p>
+      <h2 class="reveal">Exemple : Paris → aéroport Roissy-CDG</h2>
+      <p class="lead">Tarif par véhicule, pas par personne. Ces prix sont des exemples : pour un aéroport (Roissy-CDG, Orly, Beauvais…), une gare, Disneyland Paris ou un autre trajet, le prix vous est indiqué dans votre devis.</p>
     </div>
-    <div class="grid" id="track">
-      <article class="card">
-        <div class="card__vis"><img src="images/autocar.jpg" width="1000" height="750" loading="lazy" alt="Autocar Scania blanc garé à Paris"></div>
-        <h3>Autocar</h3>
-        <ul class="facts"><li><strong>49</strong> places max</li><li>Soutes à bagages</li></ul>
-        <p class="price">Tarif sur devis</p>
-        <a class="link" href="devis.html">Demander un devis</a>
-      </article>
-      <article class="card">
-        <div class="card__vis"><img src="images/van.jpg" width="1000" height="750" loading="lazy" alt="Van Mercedes noir, vue avant"></div>
-        <h3>Van</h3>
-        <ul class="facts"><li><strong>6</strong> passagers max</li><li><strong>8</strong> bagages max</li></ul>
-        <p class="price">100&nbsp;€ <small>Paris → CDG</small></p>
-        <a class="link" href="devis.html">Demander un devis</a>
-      </article>
-      <article class="card">
-        <div class="card__vis"><img src="images/berline.jpg" width="899" height="674" loading="lazy" alt="Berline Mercedes noire garée le long d’une haie"></div>
-        <h3>Berline</h3>
-        <ul class="facts"><li><strong>3</strong> passagers max</li><li><strong>3</strong> bagages max</li></ul>
-        <p class="price">90&nbsp;€ <small>Paris → CDG</small></p>
-        <a class="link" href="devis.html">Demander un devis</a>
-      </article>
-      <article class="card">
-        <div class="card__vis"><img src="images/standard.jpg" width="840" height="630" loading="lazy" alt="Berline Mercedes noire, vue de face"></div>
-        <h3>Standard</h3>
-        <ul class="facts"><li><strong>3</strong> passagers max</li><li><strong>2</strong> bagages max</li></ul>
-        <p class="price">70&nbsp;€ <small>Paris → CDG</small></p>
-        <a class="link" href="devis.html">Demander un devis</a>
-      </article>
+    <table class="tarif">
+      <caption class="sr">Exemples de tarifs VTC pour un trajet de Paris vers l’aéroport Roissy-CDG</caption>
+      <thead><tr><th scope="col">VTC</th><th scope="col">Capacité</th><th scope="col">Exemple</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Standard</th><td>3 pers. · 2 à 4 bagages</td><td>80&nbsp;€</td></tr>
+        <tr><th scope="row">Berline</th><td>3 pers. · 2 à 4 bagages</td><td>100&nbsp;€</td></tr>
+        <tr><th scope="row">Van</th><td>6 pers. · jusqu’à 10 bagages</td><td>120&nbsp;€</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="sec sec--alt" id="autocar">
+  <div class="wrap autocar">
+    <div class="autocar__vis"><img src="images/autocar.jpg" width="1000" height="750" loading="lazy" alt="Autocar Scania blanc garé à Paris"></div>
+    <div class="autocar__txt">
+      <p class="eyebrow">Autocar · groupes</p>
+      <h2 class="reveal">Autocar : jusqu’à 49 places pour vos groupes</h2>
+      <p class="lead">Sorties de groupe, transferts vers un aéroport, une gare ou Disneyland Paris… Le tarif dépend du trajet, de la durée et de la date : il est établi sur devis.</p>
+      <ul class="facts"><li><strong>49</strong> places max</li><li>Soutes à bagages</li></ul>
+      <p class="price">Tarif sur devis</p>
+      <a class="btn" href="devis.html?vehicule=Autocar">Demander un devis autocar</a>
     </div>
   </div>
 </section>
@@ -122,48 +148,29 @@
   </div>
 </section>
 
-<section class="sec sec--alt" id="tarifs">
-  <div class="wrap split">
-    <div>
-      <h2 class="reveal">Paris – CDG : le prix est fixe</h2>
-      <p class="lead">Tarif par véhicule, pas par personne. Bagages et attente à l’aéroport inclus dans le prix annoncé.</p>
-    </div>
-    <table class="tarif">
-      <caption class="sr">Tarifs Paris vers aéroport CDG</caption>
-      <thead><tr><th scope="col">Véhicule</th><th scope="col">Capacité</th><th scope="col">Prix</th></tr></thead>
-      <tbody>
-        <tr><th scope="row">Standard</th><td>3 pers. · 2 bagages</td><td>70&nbsp;€</td></tr>
-        <tr><th scope="row">Berline</th><td>3 pers. · 3 bagages</td><td>90&nbsp;€</td></tr>
-        <tr><th scope="row">Van</th><td>6 pers. · 8 bagages</td><td>100&nbsp;€</td></tr>
-        <tr><th scope="row">Autocar</th><td>49 places</td><td>Sur devis</td></tr>
-      </tbody>
-    </table>
-  </div>
-</section>
-
-<section class="sec" id="faq">
+<section class="sec sec--alt" id="faq">
   <div class="wrap faq">
     <h2 class="reveal">Questions fréquentes</h2>
     <div class="faq__list">
+      <details>
+        <summary>Quelle différence entre VTC et autocar ?</summary>
+        <p>Le VTC (standard, berline ou van) convient de 1 à 6 passagers pour un trajet précis. L’autocar accueille jusqu’à 49 personnes : il est réservé aux groupes et son tarif est établi sur devis.</p>
+      </details>
       <details>
         <summary>Comment obtenir un devis ?</summary>
         <p>Remplissez le <a href="devis.html">formulaire de devis</a> : trajet, date, nombre de passagers et de bagages. Nous vous répondons par e-mail avec un prix, sans engagement.</p>
       </details>
       <details>
-        <summary>Le prix Paris – CDG est-il vraiment fixe ?</summary>
-        <p>Oui, le tarif est annoncé avant le départ et s’applique par véhicule, pas par personne : 70&nbsp;€ en standard, 90&nbsp;€ en berline, 100&nbsp;€ en van.</p>
+        <summary>Les tarifs affichés sont-ils définitifs ?</summary>
+        <p>Ce sont des exemples pour un trajet Paris → Roissy-CDG : 80&nbsp;€ en standard, 100&nbsp;€ en berline, 120&nbsp;€ en van, par véhicule et non par personne. Le prix de votre trajet est indiqué dans votre devis.</p>
       </details>
       <details>
         <summary>Quel véhicule choisir pour mon groupe ?</summary>
-        <p>Standard jusqu’à 3 passagers et 2 bagages, berline jusqu’à 3 passagers et 3 bagages, van jusqu’à 6 passagers et 8 bagages. Au-delà, l’autocar accueille jusqu’à 49 personnes. Le formulaire vous conseille le véhicule adapté.</p>
+        <p>Standard ou berline : jusqu’à 3 passagers et 2 à 4 bagages. Van : jusqu’à 6 passagers et 10 bagages. Au-delà, l’autocar accueille jusqu’à 49 personnes. Le formulaire vous conseille le véhicule adapté.</p>
       </details>
       <details>
-        <summary>Combien coûte un autocar ?</summary>
-        <p>Le tarif de l’autocar dépend du trajet, de la durée et de la date : il est établi sur devis.</p>
-      </details>
-      <details>
-        <summary>Proposez-vous d’autres trajets que Paris – CDG ?</summary>
-        <p>Nous intervenons en Île-de-France et vers l’aéroport Roissy-CDG. Pour toute autre destination, faites-nous une demande de devis.</p>
+        <summary>Quels trajets proposez-vous ?</summary>
+        <p>Aéroports, gares, Disneyland Paris et autres trajets en Île-de-France. Pour toute autre destination, faites-nous une demande de devis.</p>
       </details>
       <details>
         <summary>Comment modifier ou annuler ma réservation ?</summary>
@@ -176,7 +183,7 @@
 <section class="cta" aria-labelledby="ctaTitle">
   <div class="wrap cta__in">
     <h2 id="ctaTitle">Organisez votre prochain déplacement</h2>
-    <p class="cta__sub">Autocar, van ou berline : dites-nous où vous allez, nous vous répondons avec un prix.</p>
+    <p class="cta__sub">VTC ou autocar : dites-nous où vous allez, nous vous répondons avec un prix.</p>
     <a class="btn btn--dark" href="devis.html">Demander un devis</a>
     <ul class="cta__checks">
       <li>Sans engagement</li>
@@ -192,26 +199,25 @@
   <div class="wrap foot__top">
     <div class="foot__brand">
       <a class="logo logo--foot" href="index.html" aria-label="JAYM Transport, accueil"><img src="images/logo.png" width="1077" height="406" alt="JAYM Transport" loading="lazy"></a>
-      <p>Transport de voyageurs en Île-de-France : autocar, van, berline et standard. Transferts Paris – Roissy-CDG à prix annoncé avant le départ.</p>
+      <p>Transport de voyageurs en Île-de-France : VTC (standard, berline, van) et autocar. Aéroports, gares et Disneyland Paris, sur devis.</p>
       <a class="btn btn--sm" href="devis.html">Demander un devis</a>
     </div>
     <nav class="foot__col" aria-label="Pied de page : navigation">
       <h2>Navigation</h2>
       <ul>
         <li><a href="index.html">Accueil</a></li>
-        <li><a href="index.html#flotte">Véhicules</a></li>
-        <li><a href="index.html#interieur">À bord</a></li>
-        <li><a href="index.html#tarifs">Tarifs Paris – CDG</a></li>
+        <li><a href="index.html#vtc">VTC</a></li>
+        <li><a href="index.html#autocar">Autocar</a></li>
+        <li><a href="index.html#tarifs">Exemples de tarifs</a></li>
         <li><a href="devis.html">Devis</a></li>
       </ul>
     </nav>
     <div class="foot__col">
-      <h2>Nos véhicules</h2>
+      <h2>Nos services</h2>
       <ul>
-        <li>Autocar, 49&nbsp;places</li>
-        <li>Van, 6&nbsp;passagers</li>
-        <li>Berline, 3&nbsp;passagers</li>
-        <li>Standard, 3&nbsp;passagers</li>
+        <li>VTC : standard, berline, van</li>
+        <li>De 1 à 6&nbsp;passagers</li>
+        <li>Autocar : jusqu’à 49&nbsp;places</li>
       </ul>
     </div>
     <div class="foot__col">
@@ -220,7 +226,7 @@
         <li><a href="tel:+33603866092">06&nbsp;03&nbsp;86&nbsp;60&nbsp;92</a></li>
         <li><a href="mailto:adtransport93@gmail.com">adtransport93@gmail.com</a></li>
         <li>2 sente de la Ferme, 93230 Romainville</li>
-        <li>Île-de-France, aéroport Roissy-CDG</li>
+        <li>Île-de-France : aéroports, gares, Disneyland Paris</li>
         <li><a class="wa" href="https://wa.me/33603866092?text=Bonjour%2C%20je%20souhaite%20un%20devis." target="_blank" rel="noopener" aria-label="Nous écrire sur WhatsApp"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" focusable="false"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.3-.15-1.263-.465-2.403-1.485-.888-.795-1.484-1.77-1.66-2.07-.174-.3-.019-.465.13-.615.136-.135.301-.345.451-.523.146-.181.194-.301.297-.496.1-.21.049-.375-.025-.524-.075-.15-.672-1.62-.922-2.206-.24-.584-.487-.51-.672-.51-.172-.015-.371-.015-.571-.015-.2 0-.523.074-.797.359-.273.3-1.045 1.02-1.045 2.475s1.07 2.865 1.219 3.075c.149.18 2.095 3.195 5.076 4.483.709.3 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414-.074-.123-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a></li>
       </ul>
     </div>

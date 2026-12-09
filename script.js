@@ -83,25 +83,6 @@ if (animated && window.gsap && window.ScrollTrigger) {
       scrollTrigger: { trigger: img, start: 'top 88%', once: true } });
   });
 
-  // Flotte : défilement horizontal épinglé (ordinateur uniquement)
-  const mm = gsap.matchMedia();
-  mm.add('(min-width: 961px)', () => {
-    const sec = document.querySelector('.fleet'), pin = $('fleetPin'), track = $('track');
-    sec.classList.add('is-h');
-    const dist = () => Math.max(0, track.scrollWidth - innerWidth);
-    const tween = gsap.to(track, { x: () => -dist(), ease: 'none',
-      scrollTrigger: { trigger: sec, pin: pin, start: 'top top', end: () => '+=' + dist(), scrub: .6, invalidateOnRefresh: true, anticipatePin: 1 } });
-    // Clavier : amener la carte focalisée à l'écran
-    const onFocus = e => {
-      const card = e.target.closest('.card'); if (!card) return;
-      const st = tween.scrollTrigger, left = card.offsetLeft;
-      const p = Math.min(1, Math.max(0, (left - 80) / dist()));
-      scrollTo({ top: st.start + p * (st.end - st.start), behavior: 'auto' });
-    };
-    track.addEventListener('focusin', onFocus);
-    return () => { track.removeEventListener('focusin', onFocus); sec.classList.remove('is-h'); gsap.set(track, { clearProps: 'transform' }); };
-  });
-
   // Les images lazy changent la hauteur : on recalcule une fois tout chargé
   addEventListener('load', () => ScrollTrigger.refresh());
 } else {
