@@ -23,7 +23,7 @@ Textes à confirmer : « réponse rapide » (aucun délai promis), « prix annon
 
 Grand pied de page (marque, navigation, véhicules, contact, liens légaux) sur toutes les pages, et quatre pages : `mentions-legales.html`, `confidentialite.html`, `cgv.html`, `cookies.html` (menu et en-tête dans `nav.js`).
 
-**Ce sont des modèles à faire valider.** Les passages surlignés en jaune `[À compléter : …]` sont à remplir avant la mise en ligne : téléphone, hébergeur, numéro d'inscription au registre des transporteurs et licence (communautaire pour les autocars, ou de transport intérieur), assurance, médiateur de la consommation (obligatoire pour vendre à des particuliers), durées de conservation, conditions d'annulation et de paiement. L'identité de l'entreprise (SAS, SIREN 910 765 726, RCS Bobigny, TVA, siège à Romainville, président) vient de la fiche societe.com et est déjà renseignée : à vérifier sur le Kbis. Les pages légales sont en `noindex` : à retirer une fois complétées.
+**Ce sont des modèles à faire valider par un juriste.** Seules les informations obligatoires restent surlignées en jaune `[À compléter : …]` : numéro d'inscription au registre VTC, licence de l'autocar, assureur et n° de contrat, hébergeur, médiateur de la consommation (si vente à des particuliers), durée de conservation des demandes, délai de paiement et pénalités de retard (clients professionnels). L'identité de l'entreprise (SAS, SIREN 910 765 726, RCS Bobigny, TVA, siège à Romainville, président, téléphone, e-mail) est déjà renseignée : à vérifier sur le Kbis. Les pages légales sont en `noindex` : à retirer une fois complétées.
 
 ## Offres et tarifs
 
